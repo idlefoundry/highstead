@@ -114,7 +114,7 @@ repository is maintained separately; each release publishes its corresponding so
 implementation. The 0.1.2 implementation source is from commit
 `62c57c22752e5b0c2a4fd2c848f321837031c7d5`.
 
-Highstead's source code is dual-licensed under **[MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE)**.
+Highstead's source code is licensed under **[Apache-2.0](LICENSE)**.
 Copyright © 2026 Idle Foundry Ltd. Brand, product marks, and proprietary paid 4K `.ifskin` skin packs
 are governed by **[TRADEMARKS.md](TRADEMARKS.md)**. [Image provenance](docs/images/README.md).
 
