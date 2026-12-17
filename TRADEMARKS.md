@@ -5,8 +5,7 @@ Copyright (c) 2026 Idle Foundry Ltd.
 ## Source Code vs. Trademarks and Commercial Assets
 
 The source code in this repository is licensed under the [Apache License, Version 2.0](LICENSE)
-(`Apache-2.0`), except where explicitly noted for third-party components in `third_party/` or
-`THIRD-PARTY-NOTICES.txt`.
+(`Apache-2.0`).
 
 **This open-source license does not grant any rights to Idle Foundry Ltd.'s trademarks,
 service marks, trade names, logos, or commercial artwork.**
@@ -17,10 +16,8 @@ The following marks, names, logos, and trade dress are trademarks of Idle Foundr
 (whether registered or unregistered):
 
 - **Idle Foundry** and **Idle Foundry Ltd.**
-- Idle Foundry product names, model designations, and plugin identifiers, including
-  **CA-72**, **CA-74**, **Highstead**, **IF-20**, **MC-79**, **Olifant**, **Resonator**,
-  **Electric Keys**, and **Ohr**, along with their associated logos, badges, icons, and
-  distinctive product branding.
+- Idle Foundry product names, designations, and plugin identifiers, along with their
+  associated logos, badges, icons, and distinctive product branding.
 
 ## Permitted and Prohibited Uses
 
