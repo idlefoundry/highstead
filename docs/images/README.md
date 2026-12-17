@@ -14,8 +14,9 @@ without a host or window, then cropped and reduced for documentation. They are n
 captures from a particular DAW. They show the built-in WORN look; settings and
 window layout can differ in use.
 
-Copyright © 2026 Idle Foundry Ltd. Highstead’s official artwork is licensed under
-[GPL-3.0-or-later](../../LICENSE), as documented in the source archive’s
-`docs/skin-packs.md`. See the archive’s `README.md` for artwork credits and the release’s
+Copyright © 2026 Idle Foundry Ltd. The images in this directory are licensed under
+[Apache-2.0](../../LICENSE); brand and product marks are governed by
+[TRADEMARKS.md](../../TRADEMARKS.md). See the archive’s `README.md` for artwork credits
+and the release’s
 [third-party notices](https://github.com/idlefoundry/highstead/releases/download/v0.1.2/THIRD-PARTY-NOTICES.txt)
 for dependency and font licences.

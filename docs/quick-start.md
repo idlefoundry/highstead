@@ -79,4 +79,4 @@ includes the complete control reference and limitations in `README.md`, plus
 `docs/skin-packs.md` for custom interfaces and `docs/mcp.md` for local agent integration.
 
 Adapted from the quick start and control reference shipped with Highstead 0.1.2.
-Copyright © 2026 Idle Foundry Ltd. [GPL-3.0-or-later](../LICENSE).
+Copyright © 2026 Idle Foundry Ltd. [Apache-2.0](../LICENSE).
